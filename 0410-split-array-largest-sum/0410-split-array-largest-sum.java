@@ -21,7 +21,7 @@ class Solution {
         low=mid+1;
        }
        }
-       return low;
+       return ans;
     }
     public int countOfStudents(int nums[],int pages){
         int students=1;
