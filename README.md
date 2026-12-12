@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0410-split-array-largest-sum) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0204-count-primes) |
@@ -421,4 +423,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0104-maximum-depth-of-binary-tree) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Rajlaxmi-23/Leetproblem/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
